@@ -1,0 +1,25 @@
+ALDANA PARA WINDOWS 10/11 x64
+
+1. Copiá o extraé toda esta carpeta a la PC.
+2. Hacé doble clic en Instalar Aldana.cmd.
+3. Pulsá Instalar Aldana en la ventana.
+4. Abrí Aldana desde el escritorio o Inicio.
+
+Incluye Python 3.14.11, Tcl/Tk, openpyxl 3.1.5 y et_xmlfile 2.0.0.
+No hace falta Python instalado, Internet, comandos ni permisos de administrador.
+Requiere aproximadamente 400 MB libres durante la instalación.
+No es compatible con Windows de 32 bits. No se verificó su ejecución en una PC Windows en esta entrega; el instalador comprueba sus componentes antes de terminar.
+
+Se instala para tu usuario en %LOCALAPPDATA%\Programs\Aldana.
+No cambia PATH ni instala Python globalmente.
+Para actualizar, cerrá Aldana y ejecutá nuevamente el instalador. Conserva las tablas CSV de la instalación previa y una copia de la versión anterior.
+Los resultados se guardan donde elijas en la aplicación.
+Si no se pueden crear accesos directos, usá Iniciar Aldana.cmd dentro de la carpeta instalada.
+
+Para quitarla: cerrá Aldana, eliminá la carpeta instalada y sus accesos directos. No borres las carpetas donde guardaste tus resultados.
+
+El motor oficial y las bibliotecas conservan sus licencias en runtime.
+Python oficial: https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.zip
+SHA256: 3cc72b5a42e613a1927f9fcf8c595760164fb488ec86db37bda4d6c6f0e75d6e
+Bibliotecas: https://pypi.org/project/openpyxl/3.1.5/ y https://pypi.org/project/et-xmlfile/2.0.0/
+No se incluyen planillas personales ni historial de trabajo.

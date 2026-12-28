@@ -1,0 +1,12 @@
+Verificaciones de esta entrega:
+- 4.890 registros del reporte original procesados sin avisos.
+- Todos los valores fuera de AI idénticos a la versión previa, incluidas las tablas de dirección y los códigos de incidencias.
+- Tabla de salida B15:AI4905 y todas las filas superiores conservadas.
+- Fórmulas AI apuntan al ingreso Y y salida AA de cada fila.
+- Propiedades del documento eliminadas; texto de comentarios y fórmulas conservados; autores anonimizados.
+- Limpieza PNG/JPEG verificada sobre datos sintéticos; conserva orientación y datos de imagen.
+- Instalación y actualización simuladas: conserva CSV previos y rechaza carpetas ajenas o componentes alterados.
+- Paquete ZIP verificado y motor oficial comprobado como Windows x64, con Tk y bibliotecas incluidas.
+- Interfaz y botón Informar error conservados de la versión del usuario.
+
+Pendiente de comprobación en destino: ejecución real del instalador, accesos directos y ventana en Windows 10/11 x64. Esta preparación se realizó en macOS. El instalador ejecuta una comprobación de Tk y lectura/escritura Excel antes de completar la instalación.
