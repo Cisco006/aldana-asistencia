@@ -1,5 +1,7 @@
 # Aldana — procesamiento de reportes de asistencia
 
+> **Uso restringido — todos los derechos reservados.** © 2026 Cisco006. Este repositorio se publica únicamente a modo de exhibición. No se concede licencia ni autorización para usar, copiar, modificar, distribuir ni instalar el código, los archivos o el instalador, salvo autorización expresa del titular.
+
 Aplicación de escritorio (Python + tkinter) para procesar reportes `.xlsx` de asistencia biométrica. Genera un libro nuevo por cada archivo con:
 
 - **Dirección General** completada según la Repartición, usando `criterios_direccion_general.csv`.
